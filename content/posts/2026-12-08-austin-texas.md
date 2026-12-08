@@ -1,0 +1,22 @@
+---
+layout: post
+title: Austin Texas
+date: 2026-12-08
+---
+
+Thanks Marcus
+
+<div class="fotorama" data-allowfullscreen="true">
+<!--https://photos.app.goo.gl/yjsyNwXXMZ973Rr26-->
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczPd6cxm8rjXAC58rWkxhkrNhgWRMrZVZHsbH4APR6Gcg6yL_WbKzLFzlDIuHkoq1GgGzvKViw42ruCrnnbLfgzYBA3Bs34KnzFMSwMa0j9PlSPyl8Dh" data-full="https://images.northbriton.net/AP1GczPd6cxm8rjXAC58rWkxhkrNhgWRMrZVZHsbH4APR6Gcg6yL_WbKzLFzlDIuHkoq1GgGzvKViw42ruCrnnbLfgzYBA3Bs34KnzFMSwMa0j9PlSPyl8Dh">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczPMSykzguqEEYvjxO894eUk6IPIH6XlJC-8Jlky2YMN8DOfcfQKwOGYKEaHWQTee1_Jx-olRmxqEgf1Liq4QPuvJo3gtvAm2sybOqJXY5Om6tpJ-Mnx" data-full="https://images.northbriton.net/AP1GczPMSykzguqEEYvjxO894eUk6IPIH6XlJC-8Jlky2YMN8DOfcfQKwOGYKEaHWQTee1_Jx-olRmxqEgf1Liq4QPuvJo3gtvAm2sybOqJXY5Om6tpJ-Mnx">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczNfV422z7jXDLZvNsuWJ2otFkKJUL9h6-YJwHgITyKvYx1R58Ghe9BF0R4J9jpAs-Prw5IulzbNyw8dpnRWb0nUCKOhM3nsvDACcf2agzbXhNNYMmNz" data-full="https://images.northbriton.net/AP1GczNfV422z7jXDLZvNsuWJ2otFkKJUL9h6-YJwHgITyKvYx1R58Ghe9BF0R4J9jpAs-Prw5IulzbNyw8dpnRWb0nUCKOhM3nsvDACcf2agzbXhNNYMmNz">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczMjjjcvu0YTdxAbbDh3Ok-VH-Q49CDPX96FuJ_VphO1mfUXd9LycCypSxxqoHq_9UFMqHvBuyO1DVB0KgalDOkruOYy2Y36gx4Yne1Asf1_SOCm72X0" data-full="https://images.northbriton.net/AP1GczMjjjcvu0YTdxAbbDh3Ok-VH-Q49CDPX96FuJ_VphO1mfUXd9LycCypSxxqoHq_9UFMqHvBuyO1DVB0KgalDOkruOYy2Y36gx4Yne1Asf1_SOCm72X0">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczOZuOOUQbvXFc5Np54ROW9z8KZQrWh5iwtY2qK9uhbNDEJd0Dt2O3tppl3rBiQEWjLnWTChIk1mPOVHPwLdzZAyNiWs3g5vDuG2WqQ61bh5UdKViP98" data-full="https://images.northbriton.net/AP1GczOZuOOUQbvXFc5Np54ROW9z8KZQrWh5iwtY2qK9uhbNDEJd0Dt2O3tppl3rBiQEWjLnWTChIk1mPOVHPwLdzZAyNiWs3g5vDuG2WqQ61bh5UdKViP98">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczOmMse4Nud7TGbiJQ_a1lGWfAHkDCra0Mh8q0pQBpGvFJNLw3cofDoLSGpz0MmkpoDLruc8lY0ZCj-TxFqaPJ8SSbUC5USG3mB9Lpgou4AMVBXNTzLM" data-full="https://images.northbriton.net/AP1GczOmMse4Nud7TGbiJQ_a1lGWfAHkDCra0Mh8q0pQBpGvFJNLw3cofDoLSGpz0MmkpoDLruc8lY0ZCj-TxFqaPJ8SSbUC5USG3mB9Lpgou4AMVBXNTzLM">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczNdjD0N7BkPw6MqcfcwFFbKG5cVHLqy_pw8OzuDUMZ7SJp24GcakB7rB9CqpWVw_Co6gq0khXc63YW8N1F_fSPNhmftTXbIBteUo-wWPFNkqRB_u1RY" data-full="https://images.northbriton.net/AP1GczNdjD0N7BkPw6MqcfcwFFbKG5cVHLqy_pw8OzuDUMZ7SJp24GcakB7rB9CqpWVw_Co6gq0khXc63YW8N1F_fSPNhmftTXbIBteUo-wWPFNkqRB_u1RY">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczPlwjKOGJ2cl6lcTspDSZAwjPWK8-9045AOYDiaV9KX-qliLno08u_vJhm5XPISS2Uxa4SCc7PQj5yZjDp2VkzzScNhpQYWpr6Vk197xhvPRVkKYl6S" data-full="https://images.northbriton.net/AP1GczPlwjKOGJ2cl6lcTspDSZAwjPWK8-9045AOYDiaV9KX-qliLno08u_vJhm5XPISS2Uxa4SCc7PQj5yZjDp2VkzzScNhpQYWpr6Vk197xhvPRVkKYl6S">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczO-LrGRSWJ5qjYfUUT3NdUJol1oszcjeDnaUQfJlKYIsrIsRQD-jYh1Ybqklv21DAZx1VHgeWB-T7a5UWY5PwwjevoORkmbsRTzGMt1hEwjly7tL6zp" data-full="https://images.northbriton.net/AP1GczO-LrGRSWJ5qjYfUUT3NdUJol1oszcjeDnaUQfJlKYIsrIsRQD-jYh1Ybqklv21DAZx1VHgeWB-T7a5UWY5PwwjevoORkmbsRTzGMt1hEwjly7tL6zp">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczMamwqJ-vQcIYyah1dXeIXGZ-qKpQOATYvcDmNcuKd3CCuplnGqes05tkI54sXkn24J9LmJRqxAFoKGSo2FX5UyFxqq1biku3GMzUUCyZu8o3hswDIm" data-full="https://images.northbriton.net/AP1GczMamwqJ-vQcIYyah1dXeIXGZ-qKpQOATYvcDmNcuKd3CCuplnGqes05tkI54sXkn24J9LmJRqxAFoKGSo2FX5UyFxqq1biku3GMzUUCyZu8o3hswDIm">
+    <img src="https://images.northbriton.net/cdn-cgi/image/width=800/https://images.northbriton.net/AP1GczNgA6E3tk0IaIX-48YiELdQSPxkokiqk6_f5oGxiZrakwmP_0-XHo8Zm1ho6bWUfDSs5vcUp3q_pN-rhhhJ0ENLG4x1dU_T8SWypgoIub1U9muPyJvu" data-full="https://images.northbriton.net/AP1GczNgA6E3tk0IaIX-48YiELdQSPxkokiqk6_f5oGxiZrakwmP_0-XHo8Zm1ho6bWUfDSs5vcUp3q_pN-rhhhJ0ENLG4x1dU_T8SWypgoIub1U9muPyJvu">
+</div>
